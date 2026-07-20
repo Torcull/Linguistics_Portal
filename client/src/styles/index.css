@@ -200,9 +200,30 @@ body {
   padding: 8px 0;
 }
 
-.pending-tag {
-  color: var(--text-muted);
-  font-style: italic;
+.status-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.75em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  vertical-align: middle;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #7a5b00;
+  border: 1px solid #f0d68a;
+}
+
+@media (prefers-color-scheme: dark) {
+  .status-pending {
+    background: #4a3b00;
+    color: #ffdd66;
+    border-color: #7a6300;
+  }
 }
 
 .auth-form {

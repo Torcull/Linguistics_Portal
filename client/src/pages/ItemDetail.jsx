@@ -120,7 +120,7 @@ export default function ItemDetail() {
             <li key={c._id}>
               <strong>{c.user?.name || 'Anonymous'}</strong>
               {c.identityTag && <span className="identity-tag"> · {c.identityTag}</span>}
-              {c.status === 'pending' && <span className="pending-tag"> (pending)</span>}
+              {c.status === 'pending' && <span className="status-badge status-pending">Pending review</span>}
               <p>{c.content}</p>
             </li>
           ))}
